@@ -1,1 +1,1 @@
-ссылка на поддержку проекта: https://shop.visageland.fun/
+ссылка на поддержку проекта: https://shop.alfhoria.fun/
