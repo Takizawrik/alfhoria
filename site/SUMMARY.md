@@ -15,7 +15,8 @@
 * [Plasmo Voice](plasmo-voice.md)
 * [Музыкальные Пластинки](muzykalnye-plastinki.md)
 * [Чаты Сервера](chaty-servera.md)
-* [Уникальные Крафты](unikalnye-krafty.md)
+* [Дополнительные механики](igrovye-mekhaniki/unikalnye-krafty/README.md)
+  * [Кисточка детектива](igrovye-mekhaniki/unikalnye-krafty/kistochka-detektiva.md)
 * [Brevery](brevery/README.md)
   * [Кастомные рецепты](brevery/kastomnye-recepty.md)
 
