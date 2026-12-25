@@ -12,6 +12,7 @@
 
 ## <i class="fa-stars">:stars:</i> Игровые механики
 
+* [Расы сервера](igrovye-mekhaniki/rasy-servera.md)
 * [Plasmo Voice](plasmo-voice.md)
 * [Музыкальные Пластинки](muzykalnye-plastinki.md)
 * [Чаты Сервера](chaty-servera.md)
